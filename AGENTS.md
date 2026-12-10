@@ -2,6 +2,4 @@
 
 使用 `uv run zx` 命令启动。
 
-## 推理（inference）在这里很便宜
-
-我们是 DeepSeek，你的 Token 用量是无限制的，不要吝惜。
+`main` 分支同步官方项目仓库并与其保持一致；`my-changes` 分支则是在 `main` 分支的基础上加入了若干自定义修改。
